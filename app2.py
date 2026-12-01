@@ -108,23 +108,23 @@ except Exception as e:
 st.sidebar.header("🧪 Feedstock Presets & Parameters")
 
 preset = st.sidebar.selectbox(
-    "Quick Load Sample Biomass (اختيار خامة جاهزة):",
+    "Quick Load Sample Biomass:",
     [
-        "Custom Input (تخصيص يدوي)",
-        "Pine Wood Sawdust (نشارة خشب الصنوبر)",
-        "Rice Husk (قش الأرز)",
-        "Sugarcane Bagasse (مصاص القصب)",
+        "Custom Input",
+        "Pine Wood Sawdust",
+        "Rice Husk",
+        "Sugarcane Bagasse",
     ],
 )
 
 # قيم افتراضية حسب الاختيار
-if preset == "Pine Wood Sawdust (نشارة خشب الصنوبر)":
+if preset == "Pine Wood Sawdust":
   def_c, def_h, def_n, def_o = 49.5, 6.2, 0.2, 44.1
   def_m, def_vm, def_ash, def_fc = 6.0, 82.0, 1.5, 16.5
-elif preset == "Rice Husk (قش الأرز)":
+elif preset == "Rice Husk":
   def_c, def_h, def_n, def_o = 38.5, 5.1, 0.6, 36.8
   def_m, def_vm, def_ash, def_fc = 8.5, 63.0, 19.0, 18.0
-elif preset == "Sugarcane Bagasse (مصاص القصب)":
+elif preset == "Sugarcane Bagasse":
   def_c, def_h, def_n, def_o = 45.2, 5.8, 0.4, 44.6
   def_m, def_vm, def_ash, def_fc = 7.5, 78.0, 4.0, 18.0
 else:
